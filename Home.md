@@ -6,7 +6,9 @@ I'd like to introduce to a project I've been working on to help me do just that.
 
 https://dashapp-375513.appspot.com/
 
-<img src="thumbnail.jpeg" alt="Data Science Job Search Tracker" width="200"/>
+<div style="text-align: center;">
+  <img src="thumbnail.jpeg" alt="Data Science Job Search Tracker" width="400"/>
+</div>
 
 The "Data Science Job Search Tracker" is a simple tool I will be working on to help me keep track of the job applications I've submitted, the companies I've applied to, and the status of each application. It also provides me with insights into my job search progress, such as the number of applications I've submitted, the number of interviews I've had, and any number of offers I've received. It will optimize my job search with a new "Cover Letter" generator that will help me create a personalized cover letter for each job application built with modern LLM technologies.
 
