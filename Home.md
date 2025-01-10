@@ -1,4 +1,6 @@
-# I'm going to hunt for a data science role like a data scientist.
+# Introduction
+
+## I'm going to hunt for a data science role like a data scientist.
 
 ### By tracking, analyzing, and optimizing my job search.
 
